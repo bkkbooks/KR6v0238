@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6v0238/v1
+canonical_location: https://kanripo.org/bkk/KR6v0238/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 李氏合邑造像碑
+  identifiers:
+    alt_id:
+    - I01n0043
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0043.xml
+    old_id: I01n0043
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0238_000.yaml, hash: 'sha256:a88b66348c74997c2d618da75d091b141b86046d6b896111569e30788dcce5e9'}
+  - {seq: 1, filename: KR6v0238_001.yaml, hash: 'sha256:e7bb81f6c89da207c8682fa3825c300dfd9c5f30f0f9d89316b59c2f763be04e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0238_001.markers.yaml, hash: 'sha256:ccee83369023d1c977df816d77f4619e9cfed216ddd2e56342a3187253fa6ff3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0238_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 920
+  label: 李氏合邑造像碑
+  type: juan
+  level: 1
+hash: sha256:f2744117fd9a9b0e3c8fe4c70508dbd528eed03a54fdf03c4eb9832be916060f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

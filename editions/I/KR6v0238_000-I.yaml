@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0238/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 李氏合邑造像碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0043.xml
+    old_id: I01n0043
+hash: sha256:a88b66348c74997c2d618da75d091b141b86046d6b896111569e30788dcce5e9
